@@ -1,0 +1,42 @@
+.master {
+    background: rgb(57, 110, 156);
+    height: 400px;
+    width: 400px;
+    box-sizing: border-box;
+    padding: 20px;
+    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: auto;
+    gap: 5px;
+
+}
+
+.sub_master1 {
+    height: 170px;
+    width: 340px;
+    background: red;
+    box-sizing: border-box;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.sub_master2 {
+    height: 170px;
+    width: 340px;
+    background: red;
+    box-sizing: border-box;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.div1,
+.div2,
+.div3,
+.div4 {
+    height: 100px;
+    width: 100px;
+    background: aliceblue;
+}
